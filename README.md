@@ -1,7 +1,7 @@
 # Stone-Paper-Scissors-Game-Project
-🪨📄✂️ Stone-Paper-Scissors Game A console-based Stone-Paper-Scissors game written in C++ using Code::Blocks. The player competes against the computer over multiple rounds, with visual feedback and sound effects. Features include customizable round count, color-coded results, and a replay option.
+ Stone-Paper-Scissors Game A console-based Stone-Paper-Scissors game written in C++ using Code::Blocks. The player competes against the computer over multiple rounds, with visual feedback and sound effects. Features include customizable round count, color-coded results, and a replay option.
 
-🎮 Features
+ Features
 
 Ask the player how many rounds to play
 
@@ -15,13 +15,13 @@ Green screen when player wins
 
 Final game summary and replay option
 
-🧱 Requirements
+ Requirements
 
 C++ compiler (e.g., g++, clang++)
 
 Windows console (for system("cls") and ANSI color codes)
 
-📁 Project Structure
+ Project Structure
 
 Stone-Paper-Scissors/
 ├── README.md
@@ -30,7 +30,7 @@ Stone-Paper-Scissors/
 ├── src/
 │   └── main.cpp
 
-🚀 How to Run
+ How to Run
 
 Clone the repository:
 
@@ -48,7 +48,7 @@ Run the game:
 
 ./game
 
-🧪 Sample Gameplay
+ Sample Gameplay
 
 How many rounds do you want to play? 5
 Round [1] begins:
@@ -59,10 +59,10 @@ Round Winner   : [Player1]
 
 If the computer wins, the screen turns red and rings a bell. If the player wins, the screen turns green.
 
-📜 License
+ License
 
 This project is licensed under the MIT License. See the LICENSE file for details.
 
-👤 Author
+ Author
 
 Created by Amine Aharkate. Contributions welcome!
